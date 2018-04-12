@@ -1,9 +1,21 @@
 # DataScienceMicroServices
-Using a simple plug and play micro service architecture with data science applications
+An example of using microservice architecture powered by Kubernetes and Azure.
 
 # Overview
 
+This project covers 
 
+1. Extract, Transform and Load (ETLing). A dockerized python module will be used to
+    
+    a. **Extracting** data from an API, in this case bitcoin prices. Because there are a good amount of points (over a million), we will have to extract it in pieces and buffer them into the database.
+
+    b. **Transforming** the data from the API into a readable format.
+
+    c. **Loading** the data into a timeseries databases, [InfluxDB](https://www.influxdata.com/).
+
+2. Data Presenation: Taking advatage of a popular dashboard called [Grafana](https://grafana.com/)
+
+[Grafana Picture](https://github.com/samkreter/DSA-Workshop/blob/master/images/grafana.png)
 
 # Deploying an AKS Cluster
 
@@ -21,7 +33,7 @@ Using a simple plug and play micro service architecture with data science applic
     az provider register -n Microsoft.ContainerService
     ```
 
-3. Create a Resource Group, see the Azure page in the repo wiki for more information on what a resource group is.
+3. Create a Resource Group, see the [Azure Wiki Page](https://github.com/samkreter/DSA-Workshop/wiki/Azure) in this repo for more information on what a resource group is.
 
     ```Bash
     az group create --name <resourceGroupName> --location eastus
