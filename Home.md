@@ -11,7 +11,7 @@ Using a simple plug and play micro service architecture with data science applic
 
     a. Go to shell.azure.com
 
-    b. click the shell button from the Azure Portal  ![cloudshell](/images/cloudshell2.png)
+    b. click the shell button from the Azure Portal  ![cloudshell](https://github.com/samkreter/DSA-Workshop/tree/master/images/cloudshell2.png)
 
 2. Make sure you have the preview mode enabled
     ```Bash
