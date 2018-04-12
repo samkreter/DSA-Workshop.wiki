@@ -15,7 +15,7 @@ This project covers
 
 2. Data Presenation: Taking advatage of a popular dashboard called [Grafana](https://grafana.com/)
 
-[Grafana Picture](https://github.com/samkreter/DSA-Workshop/blob/master/images/grafana.png)
+![Grafana Picture](https://github.com/samkreter/DSA-Workshop/blob/master/images/grafana.png)
 
 # Deploying an AKS Cluster
 
