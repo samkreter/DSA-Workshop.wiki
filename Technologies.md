@@ -33,4 +33,6 @@
 
 ### Data Sources
 
+* [Currency](https://fixer.io/): Json api for foriegn currency exchange rates. 
 
+* [Bitcoin](https://www.coindesk.com/api/): Bitcoin daily pricing index. 

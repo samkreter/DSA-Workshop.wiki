@@ -25,7 +25,9 @@ This project covers
 
 * **deploy:** holds the needed deployment configurations. There are configurations for both docker-compose and Kubernetes. We are much more focused on the Kubernetes here.
 
-* **realProcessing:** code for how I got the original data. If you are interested in some golang time transforming and basic data extration using golang and python. Nothing too interesting. 
+* **tryDataProcessing:** starter code for getting the data out of the database and interacting with it. 
+
+* **realDataAcquisition:** code for how I got the original data. If you are interested in some golang time transforming and basic data extration using golang and python. Nothing too interesting. 
 
 * **Contributions:** the cool stuff that you guys have come up with and decided to make a PR. Send in your ideas to show them off and get feedback!
 
@@ -47,10 +49,14 @@ This project covers
 
 1. Open up Cloudshell, choose either a or b. I like a the most.
 
-    a. Go to shell.azure.com
+    a1. Go to shell.azure.com
 
-    b. click the shell button from the Azure Portal  
+    or
+
+    a2. click the shell button from the Azure Portal  
     ![](https://github.com/samkreter/DSA-Workshop/blob/master/images/cloudshell2.png)
+
+    b. The first time you open this, you will need to select a subscription and click to create storage. 
 
 2. Make sure you have the preview mode enabled
     ```Bash
@@ -63,7 +69,7 @@ This project covers
 3. Create a Resource Group, see the [Azure Wiki Page](https://github.com/samkreter/DSA-Workshop/wiki/Azure) in this repo for more information on what a resource group is.
 
     ```Bash
-    az group create --name <resourceGroupName> --location eastus
+    az group create --name <resourceGroupName> --location centralus
     ```
 
 4. Create the Kubernetes Cluster
